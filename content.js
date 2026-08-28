@@ -41,9 +41,9 @@ const siteContent = {
       color: "orange",
       entries: [
         {
-          title: "Team [Number] — [Team Name]",
-          role: "Your role (e.g. Build Lead, Programmer, Driver)",
-          season: "2024–2025 season",
+          title: "Team 27356 — Hi-Gear",
+          role: "Lead Coder",
+          season: "2025–2026 season",
           description: "Write a few sentences here about what you actually did on the team - a system you built, a problem you solved, or a competition memory worth telling.",
           image: ""
         }
@@ -56,9 +56,9 @@ const siteContent = {
       color: "orange",
       entries: [
         {
-          title: "Team [Number] — [Team Name]",
-          role: "Your role on the team",
-          season: "2024–2025 season",
+          title: "Team 11171 — Hi-Gear",
+          role: "Lead Coder/Lead Driver",
+          season: "2025–2026 season",
           description: "Same idea as above - talk about your specific contribution, favorite build season moment, or what you learned.",
           image: ""
         }
@@ -71,9 +71,9 @@ const siteContent = {
       color: "green",
       entries: [
         {
-          title: "[Your School] JV Soccer",
-          role: "Position (e.g. Midfielder) — #[Jersey Number]",
-          season: "2024–2025 season",
+          title: "Winnetonka JV Soccer",
+          role: "Position (e.g. Midfielder) — #35",
+          season: "2026–2027 season",
           description: "Talk about your position, a favorite game, or what the season was like.",
           image: ""
         }
